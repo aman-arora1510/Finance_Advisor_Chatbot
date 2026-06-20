@@ -1,0 +1,11 @@
+langchain
+langchain-community
+crewai
+crewai-tools
+ollama
+streamlit
+python-dotenv
+fastapi
+uvicorn
+pydantic-settings
+pydantic
